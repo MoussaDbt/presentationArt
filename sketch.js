@@ -1,4 +1,4 @@
-let w=1000
+let w=1300
 let h=800
 let cnv
 function setup() {
@@ -153,7 +153,7 @@ function draw() {
   recursiveSquare()
 
   push()
-  circle(200+random(400),250,350)
+  circle(350,250,350)
   canvas.getContext("2d").clip()
   push()
   translate(width/4,height/4)
